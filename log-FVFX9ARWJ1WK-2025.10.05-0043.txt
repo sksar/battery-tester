@@ -1,0 +1,2671 @@
+Battery Monitoring Log - Started 2025-10-05 00:43:32
+Copyright SarInfocom - contact@sarinfocom.com
+
+==================================================================================
+=== SYSTEM INFORMATION ===
+==================================================================================
+
+macOS Version: 12.7.6
+Build: 21H1320
+
+Hardware:
+
+    Hardware Overview:
+
+      Model Name: MacBook Air
+      Model Identifier: MacBookAir7,2
+      Processor Name: Dual-Core Intel Core i5
+      Processor Speed: 1.8 GHz
+      Number of Processors: 1
+      Total Number of Cores: 2
+      L2 Cache (per Core): 256 KB
+      L3 Cache: 3 MB
+      Hyper-Threading Technology: Enabled
+      Memory: 8 GB
+      System Firmware Version: 489.0.0.0.0
+      OS Loader Version: 540.120.3~37
+      SMC Version (system): 2.27f2
+      Serial Number (system): FVFX9ARWJ1WK
+      Hardware UUID: BD000C84-C082-5AB0-97ED-28A90793714F
+      Provisioning UDID: BD000C84-C082-5AB0-97ED-28A90793714F
+
+
+Graphics/Displays:
+
+    Intel HD Graphics 6000:
+
+      Chipset Model: Intel HD Graphics 6000
+      Type: GPU
+      Bus: Built-In
+      VRAM (Dynamic, Max): 1536 MB
+      Vendor: Intel
+      Device ID: 0x1626
+      Revision ID: 0x0009
+      Metal Family: Supported, Metal GPUFamily macOS 1
+      Displays:
+        Color LCD:
+          Display Type: LCD
+          Resolution: 1440 x 900 (Widescreen eXtended Graphics Array Plus)
+          UI Looks like: 1440 x 900
+          Framebuffer Depth: 24-Bit Color (ARGB8888)
+          Main Display: Yes
+          Mirror: Off
+          Online: Yes
+          Automatically Adjust Brightness: Yes
+          Connection Type: Internal
+
+
+==================================================================================
+=== BATTERY INFORMATION ===
+==================================================================================
+
+Power:
+
+    Battery Information:
+
+      Model Information:
+          Serial Number: D8642070Y09F90JAX
+          Manufacturer: SMP
+          Device Name: bq20z451
+          Pack Lot Code: 102
+          PCB Lot Code: 304
+          Firmware Version: 506
+          Hardware Revision: 708
+          Cell Revision: 090a
+      Charge Information:
+          Fully Charged: No
+          Charging: No
+          Full Charge Capacity (mAh): 7200
+          State of Charge (%): 100
+      Health Information:
+          Cycle Count: 0
+          Condition: Normal
+
+    System Power Settings:
+
+      AC Power:
+          System Sleep Timer (Minutes): 0
+          Disk Sleep Timer (Minutes): 10
+          Display Sleep Timer (Minutes): 10
+          Wake on AC Change: No
+          Wake on Clamshell Open: Yes
+          Wake on LAN: Yes
+          AutoPowerOff Delay: 28800
+          AutoPowerOff Enabled: 1
+          Display Sleep Uses Dim: Yes
+          Hibernate Mode: 3
+          PrioritizeNetworkReachabilityOverSleep: 0
+      Battery Power:
+          System Sleep Timer (Minutes): 10
+          Disk Sleep Timer (Minutes): 10
+          Display Sleep Timer (Minutes): 15
+          Wake on AC Change: No
+          Wake on Clamshell Open: Yes
+          AutoPowerOff Delay: 28800
+          AutoPowerOff Enabled: 1
+          Current Power Source: Yes
+          Display Sleep Uses Dim: Yes
+          Hibernate Mode: 3
+          Reduce Brightness: Yes
+
+    Hardware Configuration:
+
+      UPS Installed: No
+
+    AC Charger Information:
+
+      Connected: No
+      Charging: No
+
+    Power Events:
+
+        Next Scheduled Events:
+
+              appPID: 409
+              Type: Wake
+              Scheduled By: com.apple.alarm.user-visible-Weekly Usage Report
+              Time: 05/10/25, 4:08 AM
+              UserVisible: 0
+
+              appPID: 445
+              Type: Wake
+              Scheduled By: com.apple.alarm.user-visible-Weekly Usage Report
+              Time: 12/10/25, 2:13 AM
+              UserVisible: 0
+
+
+==================================================================================
+=== STARTING LOG ===
+==================================================================================
+
+[2025-10-05 00:43:33]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; (no estimate) present: true
+Running Time: 0h 0m 1s
+
+[2025-10-05 00:44:33]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; (no estimate) present: true
+Running Time: 0h 1m 1s
+
+[2025-10-05 00:45:33]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 9:04 remaining present: true
+Running Time: 0h 2m 1s
+
+[2025-10-05 00:46:33]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 9:14 remaining present: true
+Running Time: 0h 3m 1s
+
+[2025-10-05 00:47:33]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 9:24 remaining present: true
+Running Time: 0h 4m 1s
+
+[2025-10-05 00:48:33]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 9:14 remaining present: true
+Running Time: 0h 5m 1s
+
+[2025-10-05 00:49:33]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 9:24 remaining present: true
+Running Time: 0h 6m 1s
+
+[2025-10-05 00:50:33]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 9:14 remaining present: true
+Running Time: 0h 7m 1s
+
+[2025-10-05 00:51:33]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 9:04 remaining present: true
+Running Time: 0h 8m 1s
+
+[2025-10-05 00:52:33]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 9:14 remaining present: true
+Running Time: 0h 9m 1s
+
+[2025-10-05 00:53:33]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 9:24 remaining present: true
+Running Time: 0h 10m 1s
+
+[2025-10-05 00:54:33]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 9:34 remaining present: true
+Running Time: 0h 11m 1s
+
+[2025-10-05 00:55:33]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 9:44 remaining present: true
+Running Time: 0h 12m 1s
+
+[2025-10-05 00:56:33]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 9:34 remaining present: true
+Running Time: 0h 13m 1s
+
+[2025-10-05 00:57:33]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 9:24 remaining present: true
+Running Time: 0h 14m 1s
+
+[2025-10-05 00:58:33]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 9:14 remaining present: true
+Running Time: 0h 15m 1s
+
+[2025-10-05 00:59:33]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 9:24 remaining present: true
+Running Time: 0h 16m 2s
+
+[2025-10-05 01:00:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 9:34 remaining present: true
+Running Time: 0h 17m 2s
+
+[2025-10-05 01:01:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 9:24 remaining present: true
+Running Time: 0h 18m 2s
+
+[2025-10-05 01:02:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 9:14 remaining present: true
+Running Time: 0h 19m 2s
+
+[2025-10-05 01:03:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 9:04 remaining present: true
+Running Time: 0h 20m 2s
+
+[2025-10-05 01:04:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 8:54 remaining present: true
+Running Time: 0h 21m 2s
+
+[2025-10-05 01:05:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 8:44 remaining present: true
+Running Time: 0h 22m 2s
+
+[2025-10-05 01:06:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 8:45 remaining present: true
+Running Time: 0h 23m 2s
+
+[2025-10-05 01:07:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 8:35 remaining present: true
+Running Time: 0h 24m 2s
+
+[2025-10-05 01:08:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	100%; discharging; 8:25 remaining present: true
+Running Time: 0h 25m 2s
+
+[2025-10-05 01:09:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	99%; discharging; 8:35 remaining present: true
+Running Time: 0h 26m 2s
+
+[2025-10-05 01:10:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	99%; discharging; 8:25 remaining present: true
+Running Time: 0h 27m 2s
+
+[2025-10-05 01:11:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	99%; discharging; 8:15 remaining present: true
+Running Time: 0h 28m 2s
+
+[2025-10-05 01:12:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	99%; discharging; 8:15 remaining present: true
+Running Time: 0h 29m 2s
+
+[2025-10-05 01:13:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	99%; discharging; 8:05 remaining present: true
+Running Time: 0h 30m 2s
+
+[2025-10-05 01:14:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	98%; discharging; 7:55 remaining present: true
+Running Time: 0h 31m 2s
+
+[2025-10-05 01:15:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	98%; discharging; 8:05 remaining present: true
+Running Time: 0h 32m 2s
+
+[2025-10-05 01:16:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	98%; discharging; 7:55 remaining present: true
+Running Time: 0h 33m 2s
+
+[2025-10-05 01:17:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	98%; discharging; 8:05 remaining present: true
+Running Time: 0h 34m 2s
+
+[2025-10-05 01:18:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	98%; discharging; 7:55 remaining present: true
+Running Time: 0h 35m 2s
+
+[2025-10-05 01:19:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	97%; discharging; 7:45 remaining present: true
+Running Time: 0h 36m 2s
+
+[2025-10-05 01:20:34]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	97%; discharging; 7:55 remaining present: true
+Running Time: 0h 37m 3s
+
+[2025-10-05 01:21:35]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	97%; discharging; 8:03 remaining present: true
+Running Time: 0h 38m 3s
+
+[2025-10-05 01:22:35]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	97%; discharging; 7:57 remaining present: true
+Running Time: 0h 39m 3s
+
+[2025-10-05 01:23:35]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	96%; discharging; 7:47 remaining present: true
+Running Time: 0h 40m 3s
+
+[2025-10-05 01:24:35]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	96%; discharging; 7:37 remaining present: true
+Running Time: 0h 41m 3s
+
+[2025-10-05 01:25:35]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	96%; discharging; 7:27 remaining present: true
+Running Time: 0h 42m 3s
+
+[2025-10-05 01:26:35]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	96%; discharging; 7:37 remaining present: true
+Running Time: 0h 43m 3s
+
+[2025-10-05 01:27:35]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	96%; discharging; 7:47 remaining present: true
+Running Time: 0h 44m 3s
+
+[2025-10-05 01:28:35]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	95%; discharging; 7:37 remaining present: true
+Running Time: 0h 45m 3s
+
+[2025-10-05 01:29:35]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	95%; discharging; 7:47 remaining present: true
+Running Time: 0h 46m 3s
+
+[2025-10-05 01:30:35]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	95%; discharging; 7:57 remaining present: true
+Running Time: 0h 47m 3s
+
+[2025-10-05 01:31:35]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	95%; discharging; 7:47 remaining present: true
+Running Time: 0h 48m 3s
+
+[2025-10-05 01:32:35]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	95%; discharging; 7:37 remaining present: true
+Running Time: 0h 49m 3s
+
+[2025-10-05 01:33:35]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	94%; discharging; 7:27 remaining present: true
+Running Time: 0h 50m 3s
+
+[2025-10-05 01:34:35]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	94%; discharging; 7:17 remaining present: true
+Running Time: 0h 51m 3s
+
+[2025-10-05 01:35:35]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	94%; discharging; 7:07 remaining present: true
+Running Time: 0h 52m 3s
+
+[2025-10-05 01:36:35]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	94%; discharging; 7:17 remaining present: true
+Running Time: 0h 53m 3s
+
+[2025-10-05 01:37:35]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	93%; discharging; 7:07 remaining present: true
+Running Time: 0h 54m 3s
+
+[2025-10-05 01:38:35]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	93%; discharging; 6:57 remaining present: true
+Running Time: 0h 55m 3s
+
+[2025-10-05 01:39:35]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	93%; discharging; 6:47 remaining present: true
+Running Time: 0h 56m 3s
+
+[2025-10-05 01:40:36]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	93%; discharging; 6:57 remaining present: true
+Running Time: 0h 57m 4s
+
+[2025-10-05 01:41:36]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	93%; discharging; 7:07 remaining present: true
+Running Time: 0h 58m 4s
+
+[2025-10-05 01:42:36]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	92%; discharging; 6:57 remaining present: true
+Running Time: 0h 59m 4s
+
+[2025-10-05 01:43:36]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	92%; discharging; 7:07 remaining present: true
+Running Time: 1h 0m 4s
+
+[2025-10-05 01:44:36]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	92%; discharging; 7:17 remaining present: true
+Running Time: 1h 1m 4s
+
+[2025-10-05 01:45:36]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	92%; discharging; 7:27 remaining present: true
+Running Time: 1h 2m 4s
+
+[2025-10-05 01:46:36]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	92%; discharging; 7:17 remaining present: true
+Running Time: 1h 3m 4s
+
+[2025-10-05 01:47:36]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	91%; discharging; 7:07 remaining present: true
+Running Time: 1h 4m 4s
+
+[2025-10-05 01:48:36]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	91%; discharging; 6:57 remaining present: true
+Running Time: 1h 5m 4s
+
+[2025-10-05 01:49:36]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	91%; discharging; 7:07 remaining present: true
+Running Time: 1h 6m 4s
+
+[2025-10-05 01:50:36]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	91%; discharging; 6:57 remaining present: true
+Running Time: 1h 7m 4s
+
+[2025-10-05 01:51:36]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	90%; discharging; 7:07 remaining present: true
+Running Time: 1h 8m 4s
+
+[2025-10-05 01:52:36]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	90%; discharging; 7:17 remaining present: true
+Running Time: 1h 9m 4s
+
+[2025-10-05 01:53:36]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	90%; discharging; 7:25 remaining present: true
+Running Time: 1h 10m 4s
+
+[2025-10-05 01:54:36]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	90%; discharging; 7:35 remaining present: true
+Running Time: 1h 11m 4s
+
+[2025-10-05 01:55:36]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	90%; discharging; 7:25 remaining present: true
+Running Time: 1h 12m 4s
+
+[2025-10-05 01:56:36]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	89%; discharging; 7:22 remaining present: true
+Running Time: 1h 13m 4s
+
+[2025-10-05 01:57:36]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	89%; discharging; 7:12 remaining present: true
+Running Time: 1h 14m 4s
+
+[2025-10-05 01:58:36]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	89%; discharging; 7:22 remaining present: true
+Running Time: 1h 15m 4s
+
+[2025-10-05 01:59:36]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	89%; discharging; 7:32 remaining present: true
+Running Time: 1h 16m 4s
+
+[2025-10-05 02:00:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	89%; discharging; 7:22 remaining present: true
+Running Time: 1h 17m 5s
+
+[2025-10-05 02:01:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	88%; discharging; 7:12 remaining present: true
+Running Time: 1h 18m 5s
+
+[2025-10-05 02:02:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	88%; discharging; 7:02 remaining present: true
+Running Time: 1h 19m 5s
+
+[2025-10-05 02:03:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	88%; discharging; 6:52 remaining present: true
+Running Time: 1h 20m 5s
+
+[2025-10-05 02:04:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	88%; discharging; 6:42 remaining present: true
+Running Time: 1h 21m 5s
+
+[2025-10-05 02:05:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	87%; discharging; 6:52 remaining present: true
+Running Time: 1h 22m 5s
+
+[2025-10-05 02:06:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	87%; discharging; 7:02 remaining present: true
+Running Time: 1h 23m 5s
+
+[2025-10-05 02:07:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	87%; discharging; 6:52 remaining present: true
+Running Time: 1h 24m 5s
+
+[2025-10-05 02:08:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	87%; discharging; 6:42 remaining present: true
+Running Time: 1h 25m 5s
+
+[2025-10-05 02:09:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	87%; discharging; 6:52 remaining present: true
+Running Time: 1h 26m 5s
+
+[2025-10-05 02:10:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	86%; discharging; 7:02 remaining present: true
+Running Time: 1h 27m 5s
+
+[2025-10-05 02:11:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	86%; discharging; 7:12 remaining present: true
+Running Time: 1h 28m 5s
+
+[2025-10-05 02:12:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	86%; discharging; 7:02 remaining present: true
+Running Time: 1h 29m 5s
+
+[2025-10-05 02:13:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	86%; discharging; 7:12 remaining present: true
+Running Time: 1h 30m 5s
+
+[2025-10-05 02:14:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	85%; discharging; 7:22 remaining present: true
+Running Time: 1h 31m 5s
+
+[2025-10-05 02:15:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	85%; discharging; 7:32 remaining present: true
+Running Time: 1h 32m 5s
+
+[2025-10-05 02:16:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	85%; discharging; 7:28 remaining present: true
+Running Time: 1h 33m 5s
+
+[2025-10-05 02:17:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	85%; discharging; 7:18 remaining present: true
+Running Time: 1h 34m 5s
+
+[2025-10-05 02:18:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	85%; discharging; 7:28 remaining present: true
+Running Time: 1h 35m 5s
+
+[2025-10-05 02:19:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	84%; discharging; 7:19 remaining present: true
+Running Time: 1h 36m 5s
+
+[2025-10-05 02:20:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	84%; discharging; 7:09 remaining present: true
+Running Time: 1h 37m 5s
+
+[2025-10-05 02:21:37]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	84%; discharging; 7:04 remaining present: true
+Running Time: 1h 38m 6s
+
+[2025-10-05 02:22:38]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	84%; discharging; 7:14 remaining present: true
+Running Time: 1h 39m 6s
+
+[2025-10-05 02:23:38]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	83%; discharging; 7:24 remaining present: true
+Running Time: 1h 40m 6s
+
+[2025-10-05 02:24:38]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	83%; discharging; 7:14 remaining present: true
+Running Time: 1h 41m 6s
+
+[2025-10-05 02:25:38]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	83%; discharging; 7:04 remaining present: true
+Running Time: 1h 42m 6s
+
+[2025-10-05 02:26:38]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	83%; discharging; 7:12 remaining present: true
+Running Time: 1h 43m 6s
+
+[2025-10-05 02:27:38]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	83%; discharging; 7:07 remaining present: true
+Running Time: 1h 44m 6s
+
+[2025-10-05 02:28:38]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	82%; discharging; 7:17 remaining present: true
+Running Time: 1h 45m 6s
+
+[2025-10-05 02:29:38]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	82%; discharging; 7:07 remaining present: true
+Running Time: 1h 46m 6s
+
+[2025-10-05 02:30:38]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	82%; discharging; 6:57 remaining present: true
+Running Time: 1h 47m 6s
+
+[2025-10-05 02:31:38]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	82%; discharging; 6:47 remaining present: true
+Running Time: 1h 48m 6s
+
+[2025-10-05 02:32:38]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	81%; discharging; 6:37 remaining present: true
+Running Time: 1h 49m 6s
+
+[2025-10-05 02:33:38]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	81%; discharging; 6:47 remaining present: true
+Running Time: 1h 50m 6s
+
+[2025-10-05 02:34:38]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	81%; discharging; 6:57 remaining present: true
+Running Time: 1h 51m 6s
+
+[2025-10-05 02:35:38]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	81%; discharging; 6:47 remaining present: true
+Running Time: 1h 52m 6s
+
+[2025-10-05 02:36:38]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	81%; discharging; 6:37 remaining present: true
+Running Time: 1h 53m 6s
+
+[2025-10-05 02:37:38]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	80%; discharging; 6:27 remaining present: true
+Running Time: 1h 54m 6s
+
+[2025-10-05 02:38:38]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	80%; discharging; 6:17 remaining present: true
+Running Time: 1h 55m 6s
+
+[2025-10-05 02:39:38]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	80%; discharging; 6:07 remaining present: true
+Running Time: 1h 56m 6s
+
+[2025-10-05 02:40:38]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	80%; discharging; 6:02 remaining present: true
+Running Time: 1h 57m 6s
+
+[2025-10-05 02:41:38]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	80%; discharging; 6:05 remaining present: true
+Running Time: 1h 58m 6s
+
+[2025-10-05 02:42:39]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	79%; discharging; 6:06 remaining present: true
+Running Time: 1h 59m 7s
+
+[2025-10-05 02:43:39]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	79%; discharging; 5:56 remaining present: true
+Running Time: 2h 0m 7s
+
+[2025-10-05 02:44:39]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	79%; discharging; 6:06 remaining present: true
+Running Time: 2h 1m 7s
+
+[2025-10-05 02:45:39]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	79%; discharging; 6:16 remaining present: true
+Running Time: 2h 2m 7s
+
+[2025-10-05 02:46:39]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	78%; discharging; 6:06 remaining present: true
+Running Time: 2h 3m 7s
+
+[2025-10-05 02:47:39]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	78%; discharging; 6:16 remaining present: true
+Running Time: 2h 4m 7s
+
+[2025-10-05 02:48:39]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	78%; discharging; 6:26 remaining present: true
+Running Time: 2h 5m 7s
+
+[2025-10-05 02:49:39]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	78%; discharging; 6:16 remaining present: true
+Running Time: 2h 6m 7s
+
+[2025-10-05 02:50:39]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	77%; discharging; 6:06 remaining present: true
+Running Time: 2h 7m 7s
+
+[2025-10-05 02:51:39]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	77%; discharging; 6:16 remaining present: true
+Running Time: 2h 8m 7s
+
+[2025-10-05 02:52:39]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	77%; discharging; 6:06 remaining present: true
+Running Time: 2h 9m 7s
+
+[2025-10-05 02:53:39]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	77%; discharging; 5:56 remaining present: true
+Running Time: 2h 10m 7s
+
+[2025-10-05 02:54:39]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	77%; discharging; 5:46 remaining present: true
+Running Time: 2h 11m 7s
+
+[2025-10-05 02:55:39]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	76%; discharging; 5:36 remaining present: true
+Running Time: 2h 12m 7s
+
+[2025-10-05 02:56:39]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	76%; discharging; 5:26 remaining present: true
+Running Time: 2h 13m 7s
+
+[2025-10-05 02:57:39]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	76%; discharging; 5:16 remaining present: true
+Running Time: 2h 14m 7s
+
+[2025-10-05 02:58:39]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	76%; discharging; 5:26 remaining present: true
+Running Time: 2h 15m 7s
+
+[2025-10-05 02:59:39]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	75%; discharging; 5:16 remaining present: true
+Running Time: 2h 16m 7s
+
+[2025-10-05 03:00:39]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	75%; discharging; 5:10 remaining present: true
+Running Time: 2h 17m 7s
+
+[2025-10-05 03:01:39]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	75%; discharging; 5:20 remaining present: true
+Running Time: 2h 18m 8s
+
+[2025-10-05 03:02:40]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	75%; discharging; 5:10 remaining present: true
+Running Time: 2h 19m 8s
+
+[2025-10-05 03:03:40]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	74%; discharging; 5:20 remaining present: true
+Running Time: 2h 20m 8s
+
+[2025-10-05 03:04:40]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	74%; discharging; 5:30 remaining present: true
+Running Time: 2h 21m 8s
+
+[2025-10-05 03:05:40]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	74%; discharging; 5:20 remaining present: true
+Running Time: 2h 22m 8s
+
+[2025-10-05 03:06:40]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	74%; discharging; 5:10 remaining present: true
+Running Time: 2h 23m 8s
+
+[2025-10-05 03:07:40]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	74%; discharging; 5:20 remaining present: true
+Running Time: 2h 24m 8s
+
+[2025-10-05 03:08:40]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	73%; discharging; 5:30 remaining present: true
+Running Time: 2h 25m 8s
+
+[2025-10-05 03:09:40]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	73%; discharging; 5:40 remaining present: true
+Running Time: 2h 26m 8s
+
+[2025-10-05 03:10:40]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	73%; discharging; 5:50 remaining present: true
+Running Time: 2h 27m 8s
+
+[2025-10-05 03:11:40]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	73%; discharging; 6:00 remaining present: true
+Running Time: 2h 28m 8s
+
+[2025-10-05 03:12:40]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	72%; discharging; 6:10 remaining present: true
+Running Time: 2h 29m 8s
+
+[2025-10-05 03:13:40]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	72%; discharging; 6:00 remaining present: true
+Running Time: 2h 30m 8s
+
+[2025-10-05 03:14:40]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	72%; discharging; 6:10 remaining present: true
+Running Time: 2h 31m 8s
+
+[2025-10-05 03:15:40]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	72%; discharging; 6:00 remaining present: true
+Running Time: 2h 32m 8s
+
+[2025-10-05 03:16:40]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	71%; discharging; 6:10 remaining present: true
+Running Time: 2h 33m 8s
+
+[2025-10-05 03:17:40]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	71%; discharging; 6:12 remaining present: true
+Running Time: 2h 34m 8s
+
+[2025-10-05 03:18:40]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	71%; discharging; 6:22 remaining present: true
+Running Time: 2h 35m 8s
+
+[2025-10-05 03:19:40]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	71%; discharging; 6:12 remaining present: true
+Running Time: 2h 36m 8s
+
+[2025-10-05 03:20:40]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	70%; discharging; 6:02 remaining present: true
+Running Time: 2h 37m 8s
+
+[2025-10-05 03:21:40]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	70%; discharging; 5:52 remaining present: true
+Running Time: 2h 38m 8s
+
+[2025-10-05 03:22:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	70%; discharging; 5:42 remaining present: true
+Running Time: 2h 39m 9s
+
+[2025-10-05 03:23:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	70%; discharging; 5:32 remaining present: true
+Running Time: 2h 40m 9s
+
+[2025-10-05 03:24:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	69%; discharging; 5:22 remaining present: true
+Running Time: 2h 41m 9s
+
+[2025-10-05 03:25:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	69%; discharging; 5:12 remaining present: true
+Running Time: 2h 42m 9s
+
+[2025-10-05 03:26:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	69%; discharging; 5:02 remaining present: true
+Running Time: 2h 43m 9s
+
+[2025-10-05 03:27:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	69%; discharging; 5:12 remaining present: true
+Running Time: 2h 44m 9s
+
+[2025-10-05 03:28:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	68%; discharging; 5:02 remaining present: true
+Running Time: 2h 45m 9s
+
+[2025-10-05 03:29:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	68%; discharging; 4:52 remaining present: true
+Running Time: 2h 46m 9s
+
+[2025-10-05 03:30:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	68%; discharging; 4:50 remaining present: true
+Running Time: 2h 47m 9s
+
+[2025-10-05 03:31:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	68%; discharging; 5:00 remaining present: true
+Running Time: 2h 48m 9s
+
+[2025-10-05 03:32:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	68%; discharging; 4:50 remaining present: true
+Running Time: 2h 49m 9s
+
+[2025-10-05 03:33:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	67%; discharging; 4:40 remaining present: true
+Running Time: 2h 50m 9s
+
+[2025-10-05 03:34:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	67%; discharging; 4:30 remaining present: true
+Running Time: 2h 51m 9s
+
+[2025-10-05 03:35:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	67%; discharging; 4:40 remaining present: true
+Running Time: 2h 52m 9s
+
+[2025-10-05 03:36:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	67%; discharging; 4:30 remaining present: true
+Running Time: 2h 53m 9s
+
+[2025-10-05 03:37:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	66%; discharging; 4:20 remaining present: true
+Running Time: 2h 54m 9s
+
+[2025-10-05 03:38:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	66%; discharging; 4:30 remaining present: true
+Running Time: 2h 55m 9s
+
+[2025-10-05 03:39:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	66%; discharging; 4:40 remaining present: true
+Running Time: 2h 56m 9s
+
+[2025-10-05 03:40:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	66%; discharging; 4:30 remaining present: true
+Running Time: 2h 57m 9s
+
+[2025-10-05 03:41:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	65%; discharging; 4:20 remaining present: true
+Running Time: 2h 58m 9s
+
+[2025-10-05 03:42:41]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	65%; discharging; 4:16 remaining present: true
+Running Time: 2h 59m 10s
+
+[2025-10-05 03:43:42]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	65%; discharging; 4:22 remaining present: true
+Running Time: 3h 0m 10s
+
+[2025-10-05 03:44:42]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	65%; discharging; 4:12 remaining present: true
+Running Time: 3h 1m 10s
+
+[2025-10-05 03:45:42]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	64%; discharging; 4:04 remaining present: true
+Running Time: 3h 2m 10s
+
+[2025-10-05 03:46:42]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	64%; discharging; 3:54 remaining present: true
+Running Time: 3h 3m 10s
+
+[2025-10-05 03:47:42]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	64%; discharging; 4:04 remaining present: true
+Running Time: 3h 4m 10s
+
+[2025-10-05 03:48:42]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	64%; discharging; 4:14 remaining present: true
+Running Time: 3h 5m 10s
+
+[2025-10-05 03:49:42]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	63%; discharging; 4:24 remaining present: true
+Running Time: 3h 6m 10s
+
+[2025-10-05 03:50:42]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	63%; discharging; 4:16 remaining present: true
+Running Time: 3h 7m 10s
+
+[2025-10-05 03:51:42]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	63%; discharging; 4:17 remaining present: true
+Running Time: 3h 8m 10s
+
+[2025-10-05 03:52:42]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	63%; discharging; 4:27 remaining present: true
+Running Time: 3h 9m 10s
+
+[2025-10-05 03:53:42]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	63%; discharging; 4:17 remaining present: true
+Running Time: 3h 10m 10s
+
+[2025-10-05 03:54:42]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	62%; discharging; 4:07 remaining present: true
+Running Time: 3h 11m 10s
+
+[2025-10-05 03:55:42]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	62%; discharging; 4:17 remaining present: true
+Running Time: 3h 12m 10s
+
+[2025-10-05 03:56:42]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	62%; discharging; 4:07 remaining present: true
+Running Time: 3h 13m 10s
+
+[2025-10-05 03:57:42]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	62%; discharging; 4:15 remaining present: true
+Running Time: 3h 14m 10s
+
+[2025-10-05 03:58:42]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	61%; discharging; 4:05 remaining present: true
+Running Time: 3h 15m 10s
+
+[2025-10-05 03:59:42]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	61%; discharging; 3:56 remaining present: true
+Running Time: 3h 16m 10s
+
+[2025-10-05 04:00:42]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	61%; discharging; 4:06 remaining present: true
+Running Time: 3h 17m 10s
+
+[2025-10-05 04:01:42]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	61%; discharging; 3:56 remaining present: true
+Running Time: 3h 18m 10s
+
+[2025-10-05 04:02:42]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	60%; discharging; 3:46 remaining present: true
+Running Time: 3h 19m 10s
+
+[2025-10-05 04:03:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	60%; discharging; 3:56 remaining present: true
+Running Time: 3h 20m 11s
+
+[2025-10-05 04:04:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	60%; discharging; 4:06 remaining present: true
+Running Time: 3h 21m 11s
+
+[2025-10-05 04:05:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	60%; discharging; 4:16 remaining present: true
+Running Time: 3h 22m 11s
+
+[2025-10-05 04:06:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	59%; discharging; 4:26 remaining present: true
+Running Time: 3h 23m 11s
+
+[2025-10-05 04:07:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	59%; discharging; 4:36 remaining present: true
+Running Time: 3h 24m 11s
+
+[2025-10-05 04:08:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	59%; discharging; 4:46 remaining present: true
+Running Time: 3h 25m 11s
+
+[2025-10-05 04:09:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	59%; discharging; 4:39 remaining present: true
+Running Time: 3h 26m 11s
+
+[2025-10-05 04:10:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	58%; discharging; 4:29 remaining present: true
+Running Time: 3h 27m 11s
+
+[2025-10-05 04:11:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	58%; discharging; 4:19 remaining present: true
+Running Time: 3h 28m 11s
+
+[2025-10-05 04:12:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	58%; discharging; 4:14 remaining present: true
+Running Time: 3h 29m 11s
+
+[2025-10-05 04:13:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	58%; discharging; 4:05 remaining present: true
+Running Time: 3h 30m 11s
+
+[2025-10-05 04:14:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	57%; discharging; 3:55 remaining present: true
+Running Time: 3h 31m 11s
+
+[2025-10-05 04:15:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	57%; discharging; 3:45 remaining present: true
+Running Time: 3h 32m 11s
+
+[2025-10-05 04:16:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	57%; discharging; 3:35 remaining present: true
+Running Time: 3h 33m 11s
+
+[2025-10-05 04:17:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	57%; discharging; 3:45 remaining present: true
+Running Time: 3h 34m 11s
+
+[2025-10-05 04:18:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	56%; discharging; 3:37 remaining present: true
+Running Time: 3h 35m 11s
+
+[2025-10-05 04:19:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	56%; discharging; 3:47 remaining present: true
+Running Time: 3h 36m 11s
+
+[2025-10-05 04:20:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	56%; discharging; 3:57 remaining present: true
+Running Time: 3h 37m 11s
+
+[2025-10-05 04:21:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	56%; discharging; 3:47 remaining present: true
+Running Time: 3h 38m 11s
+
+[2025-10-05 04:22:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	55%; discharging; 3:57 remaining present: true
+Running Time: 3h 39m 11s
+
+[2025-10-05 04:23:43]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	55%; discharging; 4:07 remaining present: true
+Running Time: 3h 40m 12s
+
+[2025-10-05 04:24:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	55%; discharging; 4:17 remaining present: true
+Running Time: 3h 41m 12s
+
+[2025-10-05 04:25:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	55%; discharging; 4:16 remaining present: true
+Running Time: 3h 42m 12s
+
+[2025-10-05 04:26:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	55%; discharging; 4:06 remaining present: true
+Running Time: 3h 43m 12s
+
+[2025-10-05 04:27:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	54%; discharging; 4:12 remaining present: true
+Running Time: 3h 44m 12s
+
+[2025-10-05 04:28:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	54%; discharging; 4:02 remaining present: true
+Running Time: 3h 45m 12s
+
+[2025-10-05 04:29:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	54%; discharging; 4:11 remaining present: true
+Running Time: 3h 46m 12s
+
+[2025-10-05 04:30:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	54%; discharging; 4:01 remaining present: true
+Running Time: 3h 47m 12s
+
+[2025-10-05 04:31:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	53%; discharging; 4:11 remaining present: true
+Running Time: 3h 48m 12s
+
+[2025-10-05 04:32:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	53%; discharging; 4:21 remaining present: true
+Running Time: 3h 49m 12s
+
+[2025-10-05 04:33:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	53%; discharging; 4:11 remaining present: true
+Running Time: 3h 50m 12s
+
+[2025-10-05 04:34:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	53%; discharging; 4:21 remaining present: true
+Running Time: 3h 51m 12s
+
+[2025-10-05 04:35:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	52%; discharging; 4:11 remaining present: true
+Running Time: 3h 52m 12s
+
+[2025-10-05 04:36:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	52%; discharging; 4:01 remaining present: true
+Running Time: 3h 53m 12s
+
+[2025-10-05 04:37:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	52%; discharging; 4:11 remaining present: true
+Running Time: 3h 54m 12s
+
+[2025-10-05 04:38:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	52%; discharging; 4:01 remaining present: true
+Running Time: 3h 55m 12s
+
+[2025-10-05 04:39:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	51%; discharging; 3:51 remaining present: true
+Running Time: 3h 56m 12s
+
+[2025-10-05 04:40:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	51%; discharging; 3:41 remaining present: true
+Running Time: 3h 57m 12s
+
+[2025-10-05 04:41:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	51%; discharging; 3:31 remaining present: true
+Running Time: 3h 58m 12s
+
+[2025-10-05 04:42:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	51%; discharging; 3:41 remaining present: true
+Running Time: 3h 59m 12s
+
+[2025-10-05 04:43:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	50%; discharging; 3:31 remaining present: true
+Running Time: 4h 0m 12s
+
+[2025-10-05 04:44:44]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	50%; discharging; 3:41 remaining present: true
+Running Time: 4h 1m 13s
+
+[2025-10-05 04:45:45]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	50%; discharging; 3:31 remaining present: true
+Running Time: 4h 2m 13s
+
+[2025-10-05 04:46:45]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	50%; discharging; 3:21 remaining present: true
+Running Time: 4h 3m 13s
+
+[2025-10-05 04:47:45]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	49%; discharging; 3:11 remaining present: true
+Running Time: 4h 4m 13s
+
+[2025-10-05 04:48:45]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	49%; discharging; 3:01 remaining present: true
+Running Time: 4h 5m 13s
+
+[2025-10-05 04:49:45]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	49%; discharging; 3:11 remaining present: true
+Running Time: 4h 6m 13s
+
+[2025-10-05 04:50:45]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	49%; discharging; 3:01 remaining present: true
+Running Time: 4h 7m 13s
+
+[2025-10-05 04:51:45]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	48%; discharging; 3:11 remaining present: true
+Running Time: 4h 8m 13s
+
+[2025-10-05 04:52:45]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	48%; discharging; 3:21 remaining present: true
+Running Time: 4h 9m 13s
+
+[2025-10-05 04:53:45]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	48%; discharging; 3:11 remaining present: true
+Running Time: 4h 10m 13s
+
+[2025-10-05 04:54:45]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	48%; discharging; 3:01 remaining present: true
+Running Time: 4h 11m 13s
+
+[2025-10-05 04:55:45]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	47%; discharging; 3:11 remaining present: true
+Running Time: 4h 12m 13s
+
+[2025-10-05 04:56:45]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	47%; discharging; 3:21 remaining present: true
+Running Time: 4h 13m 13s
+
+[2025-10-05 04:57:45]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	47%; discharging; 3:31 remaining present: true
+Running Time: 4h 14m 13s
+
+[2025-10-05 04:58:45]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	47%; discharging; 3:21 remaining present: true
+Running Time: 4h 15m 13s
+
+[2025-10-05 04:59:45]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	46%; discharging; 3:12 remaining present: true
+Running Time: 4h 16m 13s
+
+[2025-10-05 05:00:45]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	46%; discharging; 3:02 remaining present: true
+Running Time: 4h 17m 13s
+
+[2025-10-05 05:01:45]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	46%; discharging; 3:12 remaining present: true
+Running Time: 4h 18m 13s
+
+[2025-10-05 05:02:45]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	46%; discharging; 3:21 remaining present: true
+Running Time: 4h 19m 13s
+
+[2025-10-05 05:03:45]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	45%; discharging; 3:11 remaining present: true
+Running Time: 4h 20m 13s
+
+[2025-10-05 05:04:45]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	45%; discharging; 3:01 remaining present: true
+Running Time: 4h 21m 14s
+
+[2025-10-05 05:05:46]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	45%; discharging; 3:06 remaining present: true
+Running Time: 4h 22m 14s
+
+[2025-10-05 05:06:46]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	45%; discharging; 3:16 remaining present: true
+Running Time: 4h 23m 14s
+
+[2025-10-05 05:07:46]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	44%; discharging; 3:06 remaining present: true
+Running Time: 4h 24m 14s
+
+[2025-10-05 05:08:46]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	44%; discharging; 2:56 remaining present: true
+Running Time: 4h 25m 14s
+
+[2025-10-05 05:09:46]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	44%; discharging; 2:54 remaining present: true
+Running Time: 4h 26m 14s
+
+[2025-10-05 05:10:46]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	44%; discharging; 2:44 remaining present: true
+Running Time: 4h 27m 14s
+
+[2025-10-05 05:11:46]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	43%; discharging; 2:54 remaining present: true
+Running Time: 4h 28m 14s
+
+[2025-10-05 05:12:46]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	43%; discharging; 3:04 remaining present: true
+Running Time: 4h 29m 14s
+
+[2025-10-05 05:13:46]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	43%; discharging; 3:14 remaining present: true
+Running Time: 4h 30m 14s
+
+[2025-10-05 05:14:46]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	43%; discharging; 3:04 remaining present: true
+Running Time: 4h 31m 14s
+
+[2025-10-05 05:15:46]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	42%; discharging; 2:54 remaining present: true
+Running Time: 4h 32m 14s
+
+[2025-10-05 05:16:46]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	42%; discharging; 3:04 remaining present: true
+Running Time: 4h 33m 14s
+
+[2025-10-05 05:17:46]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	42%; discharging; 2:54 remaining present: true
+Running Time: 4h 34m 14s
+
+[2025-10-05 05:18:46]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	42%; discharging; 2:44 remaining present: true
+Running Time: 4h 35m 14s
+
+[2025-10-05 05:19:46]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	41%; discharging; 2:54 remaining present: true
+Running Time: 4h 36m 14s
+
+[2025-10-05 05:20:46]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	41%; discharging; 3:04 remaining present: true
+Running Time: 4h 37m 14s
+
+[2025-10-05 05:21:46]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	41%; discharging; 2:54 remaining present: true
+Running Time: 4h 38m 14s
+
+[2025-10-05 05:22:46]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	41%; discharging; 3:04 remaining present: true
+Running Time: 4h 39m 14s
+
+[2025-10-05 05:23:46]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	41%; discharging; 2:54 remaining present: true
+Running Time: 4h 40m 14s
+
+[2025-10-05 05:24:46]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	40%; discharging; 3:04 remaining present: true
+Running Time: 4h 41m 14s
+
+[2025-10-05 05:25:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	40%; discharging; 3:14 remaining present: true
+Running Time: 4h 42m 15s
+
+[2025-10-05 05:26:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	40%; discharging; 3:04 remaining present: true
+Running Time: 4h 43m 15s
+
+[2025-10-05 05:27:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	40%; discharging; 3:14 remaining present: true
+Running Time: 4h 44m 15s
+
+[2025-10-05 05:28:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	39%; discharging; 3:04 remaining present: true
+Running Time: 4h 45m 15s
+
+[2025-10-05 05:29:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	39%; discharging; 2:55 remaining present: true
+Running Time: 4h 46m 15s
+
+[2025-10-05 05:30:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	39%; discharging; 2:45 remaining present: true
+Running Time: 4h 47m 15s
+
+[2025-10-05 05:31:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	39%; discharging; 2:55 remaining present: true
+Running Time: 4h 48m 15s
+
+[2025-10-05 05:32:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	38%; discharging; 2:45 remaining present: true
+Running Time: 4h 49m 15s
+
+[2025-10-05 05:33:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	38%; discharging; 2:49 remaining present: true
+Running Time: 4h 50m 15s
+
+[2025-10-05 05:34:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	38%; discharging; 2:54 remaining present: true
+Running Time: 4h 51m 15s
+
+[2025-10-05 05:35:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	38%; discharging; 2:44 remaining present: true
+Running Time: 4h 52m 15s
+
+[2025-10-05 05:36:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	37%; discharging; 2:34 remaining present: true
+Running Time: 4h 53m 15s
+
+[2025-10-05 05:37:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	37%; discharging; 2:44 remaining present: true
+Running Time: 4h 54m 15s
+
+[2025-10-05 05:38:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	37%; discharging; 2:34 remaining present: true
+Running Time: 4h 55m 15s
+
+[2025-10-05 05:39:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	37%; discharging; 2:43 remaining present: true
+Running Time: 4h 56m 15s
+
+[2025-10-05 05:40:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	36%; discharging; 2:33 remaining present: true
+Running Time: 4h 57m 15s
+
+[2025-10-05 05:41:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	36%; discharging; 2:43 remaining present: true
+Running Time: 4h 58m 15s
+
+[2025-10-05 05:42:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	36%; discharging; 2:33 remaining present: true
+Running Time: 4h 59m 15s
+
+[2025-10-05 05:43:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	36%; discharging; 2:24 remaining present: true
+Running Time: 5h 0m 15s
+
+[2025-10-05 05:44:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	35%; discharging; 2:34 remaining present: true
+Running Time: 5h 1m 15s
+
+[2025-10-05 05:45:47]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	35%; discharging; 2:24 remaining present: true
+Running Time: 5h 2m 16s
+
+[2025-10-05 05:46:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	35%; discharging; 2:34 remaining present: true
+Running Time: 5h 3m 16s
+
+[2025-10-05 05:47:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	35%; discharging; 2:44 remaining present: true
+Running Time: 5h 4m 16s
+
+[2025-10-05 05:48:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	34%; discharging; 2:34 remaining present: true
+Running Time: 5h 5m 16s
+
+[2025-10-05 05:49:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	34%; discharging; 2:24 remaining present: true
+Running Time: 5h 6m 16s
+
+[2025-10-05 05:50:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	34%; discharging; 2:25 remaining present: true
+Running Time: 5h 7m 16s
+
+[2025-10-05 05:51:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	34%; discharging; 2:15 remaining present: true
+Running Time: 5h 8m 16s
+
+[2025-10-05 05:52:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	33%; discharging; 2:20 remaining present: true
+Running Time: 5h 9m 16s
+
+[2025-10-05 05:53:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	33%; discharging; 2:10 remaining present: true
+Running Time: 5h 10m 16s
+
+[2025-10-05 05:54:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	33%; discharging; 2:05 remaining present: true
+Running Time: 5h 11m 16s
+
+[2025-10-05 05:55:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	33%; discharging; 2:15 remaining present: true
+Running Time: 5h 12m 16s
+
+[2025-10-05 05:56:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	32%; discharging; 2:25 remaining present: true
+Running Time: 5h 13m 16s
+
+[2025-10-05 05:57:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	32%; discharging; 2:15 remaining present: true
+Running Time: 5h 14m 16s
+
+[2025-10-05 05:58:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	32%; discharging; 2:25 remaining present: true
+Running Time: 5h 15m 16s
+
+[2025-10-05 05:59:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	32%; discharging; 2:15 remaining present: true
+Running Time: 5h 16m 16s
+
+[2025-10-05 06:00:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	31%; discharging; 2:05 remaining present: true
+Running Time: 5h 17m 16s
+
+[2025-10-05 06:01:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	31%; discharging; 2:10 remaining present: true
+Running Time: 5h 18m 16s
+
+[2025-10-05 06:02:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	31%; discharging; 2:20 remaining present: true
+Running Time: 5h 19m 16s
+
+[2025-10-05 06:03:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	31%; discharging; 2:30 remaining present: true
+Running Time: 5h 20m 16s
+
+[2025-10-05 06:04:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	30%; discharging; 2:23 remaining present: true
+Running Time: 5h 21m 16s
+
+[2025-10-05 06:05:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	30%; discharging; 2:33 remaining present: true
+Running Time: 5h 22m 16s
+
+[2025-10-05 06:06:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	30%; discharging; 2:28 remaining present: true
+Running Time: 5h 23m 16s
+
+[2025-10-05 06:07:48]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	30%; discharging; 2:18 remaining present: true
+Running Time: 5h 24m 16s
+
+[2025-10-05 06:08:49]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	29%; discharging; 2:28 remaining present: true
+Running Time: 5h 25m 17s
+
+[2025-10-05 06:09:49]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	29%; discharging; 2:18 remaining present: true
+Running Time: 5h 26m 17s
+
+[2025-10-05 06:10:49]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	29%; discharging; 2:08 remaining present: true
+Running Time: 5h 27m 17s
+
+[2025-10-05 06:11:49]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	29%; discharging; 1:58 remaining present: true
+Running Time: 5h 28m 17s
+
+[2025-10-05 06:12:49]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	28%; discharging; 1:48 remaining present: true
+Running Time: 5h 29m 17s
+
+[2025-10-05 06:13:49]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	28%; discharging; 1:42 remaining present: true
+Running Time: 5h 30m 17s
+
+[2025-10-05 06:14:49]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	28%; discharging; 1:52 remaining present: true
+Running Time: 5h 31m 17s
+
+[2025-10-05 06:15:49]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	28%; discharging; 1:45 remaining present: true
+Running Time: 5h 32m 17s
+
+[2025-10-05 06:16:49]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	27%; discharging; 1:35 remaining present: true
+Running Time: 5h 33m 17s
+
+[2025-10-05 06:17:49]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	27%; discharging; 1:44 remaining present: true
+Running Time: 5h 34m 17s
+
+[2025-10-05 06:18:49]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	27%; discharging; 1:36 remaining present: true
+Running Time: 5h 35m 17s
+
+[2025-10-05 06:19:49]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	27%; discharging; 1:27 remaining present: true
+Running Time: 5h 36m 17s
+
+[2025-10-05 06:20:49]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	26%; discharging; 1:35 remaining present: true
+Running Time: 5h 37m 17s
+
+[2025-10-05 06:21:49]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	26%; discharging; 1:29 remaining present: true
+Running Time: 5h 38m 17s
+
+[2025-10-05 06:22:49]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	26%; discharging; 1:24 remaining present: true
+Running Time: 5h 39m 17s
+
+[2025-10-05 06:23:49]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	26%; discharging; 1:32 remaining present: true
+Running Time: 5h 40m 17s
+
+[2025-10-05 06:24:49]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	25%; discharging; 1:41 remaining present: true
+Running Time: 5h 41m 17s
+
+[2025-10-05 06:25:49]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	25%; discharging; 1:51 remaining present: true
+Running Time: 5h 42m 17s
+
+[2025-10-05 06:26:49]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	25%; discharging; 1:48 remaining present: true
+Running Time: 5h 43m 17s
+
+[2025-10-05 06:27:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	24%; discharging; 1:38 remaining present: true
+Running Time: 5h 44m 18s
+
+[2025-10-05 06:28:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	24%; discharging; 1:41 remaining present: true
+Running Time: 5h 45m 18s
+
+[2025-10-05 06:29:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	24%; discharging; 1:51 remaining present: true
+Running Time: 5h 46m 18s
+
+[2025-10-05 06:30:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	24%; discharging; 2:01 remaining present: true
+Running Time: 5h 47m 18s
+
+[2025-10-05 06:31:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	24%; discharging; 2:09 remaining present: true
+Running Time: 5h 48m 18s
+
+[2025-10-05 06:32:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	23%; discharging; 2:19 remaining present: true
+Running Time: 5h 49m 18s
+
+[2025-10-05 06:33:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	23%; discharging; 2:21 remaining present: true
+Running Time: 5h 50m 18s
+
+[2025-10-05 06:34:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	23%; discharging; 2:11 remaining present: true
+Running Time: 5h 51m 18s
+
+[2025-10-05 06:35:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	23%; discharging; 2:21 remaining present: true
+Running Time: 5h 52m 18s
+
+[2025-10-05 06:36:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	23%; discharging; 2:11 remaining present: true
+Running Time: 5h 53m 18s
+
+[2025-10-05 06:37:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	22%; discharging; 2:21 remaining present: true
+Running Time: 5h 54m 18s
+
+[2025-10-05 06:38:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	22%; discharging; 2:31 remaining present: true
+Running Time: 5h 55m 18s
+
+[2025-10-05 06:39:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	22%; discharging; 2:21 remaining present: true
+Running Time: 5h 56m 18s
+
+[2025-10-05 06:40:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	22%; discharging; 2:11 remaining present: true
+Running Time: 5h 57m 18s
+
+[2025-10-05 06:41:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	22%; discharging; 2:01 remaining present: true
+Running Time: 5h 58m 18s
+
+[2025-10-05 06:42:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	21%; discharging; 2:04 remaining present: true
+Running Time: 5h 59m 18s
+
+[2025-10-05 06:43:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	21%; discharging; 2:04 remaining present: true
+Running Time: 6h 0m 18s
+
+[2025-10-05 06:44:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	21%; discharging; 1:54 remaining present: true
+Running Time: 6h 1m 18s
+
+[2025-10-05 06:45:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	21%; discharging; 1:44 remaining present: true
+Running Time: 6h 2m 18s
+
+[2025-10-05 06:46:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	21%; discharging; 1:54 remaining present: true
+Running Time: 6h 3m 18s
+
+[2025-10-05 06:47:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	20%; discharging; 2:04 remaining present: true
+Running Time: 6h 4m 18s
+
+[2025-10-05 06:48:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	20%; discharging; 1:54 remaining present: true
+Running Time: 6h 5m 18s
+
+[2025-10-05 06:49:50]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	20%; discharging; 1:59 remaining present: true
+Running Time: 6h 6m 19s
+
+[2025-10-05 06:50:51]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	20%; discharging; 1:49 remaining present: true
+Running Time: 6h 7m 19s
+
+[2025-10-05 06:51:51]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	19%; discharging; 1:39 remaining present: true
+Running Time: 6h 8m 19s
+
+[2025-10-05 06:52:51]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	19%; discharging; 1:39 remaining present: true
+Running Time: 6h 9m 19s
+
+[2025-10-05 06:53:51]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	19%; discharging; 1:30 remaining present: true
+Running Time: 6h 10m 19s
+
+[2025-10-05 06:54:51]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	19%; discharging; 1:33 remaining present: true
+Running Time: 6h 11m 19s
+
+[2025-10-05 06:55:51]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	19%; discharging; 1:31 remaining present: true
+Running Time: 6h 12m 19s
+
+[2025-10-05 06:56:51]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	19%; discharging; 1:40 remaining present: true
+Running Time: 6h 13m 19s
+
+[2025-10-05 06:57:51]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	18%; discharging; 1:48 remaining present: true
+Running Time: 6h 14m 19s
+
+[2025-10-05 06:58:51]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	18%; discharging; 1:38 remaining present: true
+Running Time: 6h 15m 19s
+
+[2025-10-05 06:59:51]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	18%; discharging; 1:29 remaining present: true
+Running Time: 6h 16m 19s
+
+[2025-10-05 07:00:51]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	18%; discharging; 1:21 remaining present: true
+Running Time: 6h 17m 19s
+
+[2025-10-05 07:01:51]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	18%; discharging; 1:22 remaining present: true
+Running Time: 6h 18m 19s
+
+[2025-10-05 07:02:51]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	17%; discharging; 1:30 remaining present: true
+Running Time: 6h 19m 19s
+
+[2025-10-05 07:03:51]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	17%; discharging; 1:39 remaining present: true
+Running Time: 6h 20m 19s
+
+[2025-10-05 07:04:51]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	17%; discharging; 1:30 remaining present: true
+Running Time: 6h 21m 19s
+
+[2025-10-05 07:05:51]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	17%; discharging; 1:39 remaining present: true
+Running Time: 6h 22m 19s
+
+[2025-10-05 07:06:51]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	17%; discharging; 1:48 remaining present: true
+Running Time: 6h 23m 19s
+
+[2025-10-05 07:07:51]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	16%; discharging; 1:50 remaining present: true
+Running Time: 6h 24m 19s
+
+[2025-10-05 07:08:51]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	16%; discharging; 1:40 remaining present: true
+Running Time: 6h 25m 19s
+
+[2025-10-05 07:09:51]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	16%; discharging; 1:30 remaining present: true
+Running Time: 6h 26m 20s
+
+[2025-10-05 07:10:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	16%; discharging; 1:27 remaining present: true
+Running Time: 6h 27m 20s
+
+[2025-10-05 07:11:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	16%; discharging; 1:32 remaining present: true
+Running Time: 6h 28m 20s
+
+[2025-10-05 07:12:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	15%; discharging; 1:23 remaining present: true
+Running Time: 6h 29m 20s
+
+[2025-10-05 07:13:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	15%; discharging; 1:15 remaining present: true
+Running Time: 6h 30m 20s
+
+[2025-10-05 07:14:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	15%; discharging; 1:08 remaining present: true
+Running Time: 6h 31m 20s
+
+[2025-10-05 07:15:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	15%; discharging; 1:14 remaining present: true
+Running Time: 6h 32m 20s
+
+[2025-10-05 07:16:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	15%; discharging; 1:14 remaining present: true
+Running Time: 6h 33m 20s
+
+[2025-10-05 07:17:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	14%; discharging; 1:19 remaining present: true
+Running Time: 6h 34m 20s
+
+[2025-10-05 07:18:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	14%; discharging; 1:14 remaining present: true
+Running Time: 6h 35m 20s
+
+[2025-10-05 07:19:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	14%; discharging; 1:21 remaining present: true
+Running Time: 6h 36m 20s
+
+[2025-10-05 07:20:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	14%; discharging; 1:29 remaining present: true
+Running Time: 6h 37m 20s
+
+[2025-10-05 07:21:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	14%; discharging; 1:21 remaining present: true
+Running Time: 6h 38m 20s
+
+[2025-10-05 07:22:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	14%; discharging; 1:29 remaining present: true
+Running Time: 6h 39m 20s
+
+[2025-10-05 07:23:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	13%; discharging; 1:21 remaining present: true
+Running Time: 6h 40m 20s
+
+[2025-10-05 07:24:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	13%; discharging; 1:13 remaining present: true
+Running Time: 6h 41m 20s
+
+[2025-10-05 07:25:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	13%; discharging; 1:06 remaining present: true
+Running Time: 6h 42m 20s
+
+[2025-10-05 07:26:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	13%; discharging; 1:12 remaining present: true
+Running Time: 6h 43m 20s
+
+[2025-10-05 07:27:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	13%; discharging; 1:19 remaining present: true
+Running Time: 6h 44m 20s
+
+[2025-10-05 07:28:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	12%; discharging; 1:12 remaining present: true
+Running Time: 6h 45m 20s
+
+[2025-10-05 07:29:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	12%; discharging; 1:10 remaining present: true
+Running Time: 6h 46m 20s
+
+[2025-10-05 07:30:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	12%; discharging; 1:03 remaining present: true
+Running Time: 6h 47m 20s
+
+[2025-10-05 07:31:52]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	12%; discharging; 1:09 remaining present: true
+Running Time: 6h 48m 21s
+
+[2025-10-05 07:32:53]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	12%; discharging; 1:03 remaining present: true
+Running Time: 6h 49m 21s
+
+[2025-10-05 07:33:53]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	11%; discharging; 0:58 remaining present: true
+Running Time: 6h 50m 21s
+
+[2025-10-05 07:34:53]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	11%; discharging; 1:03 remaining present: true
+Running Time: 6h 51m 21s
+
+[2025-10-05 07:35:53]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	11%; discharging; 0:57 remaining present: true
+Running Time: 6h 52m 21s
+
+[2025-10-05 07:36:53]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	11%; discharging; 1:02 remaining present: true
+Running Time: 6h 53m 21s
+
+[2025-10-05 07:37:53]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	11%; discharging; 0:56 remaining present: true
+Running Time: 6h 54m 21s
+
+[2025-10-05 07:38:53]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	11%; discharging; 1:01 remaining present: true
+Running Time: 6h 55m 21s
+
+[2025-10-05 07:39:53]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	10%; discharging; 0:55 remaining present: true
+Running Time: 6h 56m 21s
+
+[2025-10-05 07:40:53]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	10%; discharging; 0:57 remaining present: true
+Running Time: 6h 57m 21s
+
+[2025-10-05 07:41:53]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	10%; discharging; 0:52 remaining present: true
+Running Time: 6h 58m 21s
+
+[2025-10-05 07:42:53]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	10%; discharging; 0:48 remaining present: true
+Running Time: 6h 59m 21s
+
+[2025-10-05 07:43:53]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	10%; discharging; 0:52 remaining present: true
+Running Time: 7h 0m 21s
+
+[2025-10-05 07:44:53]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	9%; discharging; 0:53 remaining present: true
+Running Time: 7h 1m 21s
+
+[2025-10-05 07:45:53]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	9%; discharging; 0:48 remaining present: true
+Running Time: 7h 2m 21s
+
+[2025-10-05 07:46:53]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	9%; discharging; 0:50 remaining present: true
+Running Time: 7h 3m 21s
+
+[2025-10-05 07:47:53]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	9%; discharging; 0:55 remaining present: true
+Running Time: 7h 4m 21s
+
+[2025-10-05 07:48:53]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	9%; discharging; 0:50 remaining present: true
+Running Time: 7h 5m 21s
+
+[2025-10-05 07:49:53]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	8%; discharging; 0:45 remaining present: true
+Running Time: 7h 6m 21s
+
+[2025-10-05 07:50:53]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	8%; discharging; 0:49 remaining present: true
+Running Time: 7h 7m 21s
+
+[2025-10-05 07:51:53]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	8%; discharging; 0:53 remaining present: true
+Running Time: 7h 8m 21s
+
+[2025-10-05 07:52:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	8%; discharging; 0:48 remaining present: true
+Running Time: 7h 9m 22s
+
+[2025-10-05 07:53:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	8%; discharging; 0:44 remaining present: true
+Running Time: 7h 10m 22s
+
+[2025-10-05 07:54:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:40 remaining present: true
+Running Time: 7h 11m 22s
+
+[2025-10-05 07:55:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:36 remaining present: true
+Running Time: 7h 12m 22s
+
+[2025-10-05 07:56:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:37 remaining present: true
+Running Time: 7h 13m 22s
+
+[2025-10-05 07:57:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:39 remaining present: true
+Running Time: 7h 14m 22s
+
+[2025-10-05 07:58:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:42 remaining present: true
+Running Time: 7h 15m 22s
+
+[2025-10-05 07:59:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:46 remaining present: true
+Running Time: 7h 16m 22s
+
+[2025-10-05 08:00:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:42 remaining present: true
+Running Time: 7h 17m 22s
+
+[2025-10-05 08:01:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:46 remaining present: true
+Running Time: 7h 18m 22s
+
+[2025-10-05 08:02:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:42 remaining present: true
+Running Time: 7h 19m 22s
+
+[2025-10-05 08:03:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:38 remaining present: true
+Running Time: 7h 20m 22s
+
+[2025-10-05 08:04:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:41 remaining present: true
+Running Time: 7h 21m 22s
+
+[2025-10-05 08:05:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:45 remaining present: true
+Running Time: 7h 22m 22s
+
+[2025-10-05 08:06:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:41 remaining present: true
+Running Time: 7h 23m 22s
+
+[2025-10-05 08:07:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:37 remaining present: true
+Running Time: 7h 24m 22s
+
+[2025-10-05 08:08:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:34 remaining present: true
+Running Time: 7h 25m 22s
+
+[2025-10-05 08:09:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:31 remaining present: true
+Running Time: 7h 26m 22s
+
+[2025-10-05 08:10:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:34 remaining present: true
+Running Time: 7h 27m 22s
+
+[2025-10-05 08:11:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:37 remaining present: true
+Running Time: 7h 28m 22s
+
+[2025-10-05 08:12:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:40 remaining present: true
+Running Time: 7h 29m 22s
+
+[2025-10-05 08:13:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:44 remaining present: true
+Running Time: 7h 30m 22s
+
+[2025-10-05 08:14:54]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:48 remaining present: true
+Running Time: 7h 31m 22s
+
+[2025-10-05 08:15:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:44 remaining present: true
+Running Time: 7h 32m 23s
+
+[2025-10-05 08:16:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:40 remaining present: true
+Running Time: 7h 33m 23s
+
+[2025-10-05 08:17:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:38 remaining present: true
+Running Time: 7h 34m 23s
+
+[2025-10-05 08:18:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:35 remaining present: true
+Running Time: 7h 35m 23s
+
+[2025-10-05 08:19:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:38 remaining present: true
+Running Time: 7h 36m 23s
+
+[2025-10-05 08:20:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:41 remaining present: true
+Running Time: 7h 37m 23s
+
+[2025-10-05 08:21:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:45 remaining present: true
+Running Time: 7h 38m 23s
+
+[2025-10-05 08:22:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:41 remaining present: true
+Running Time: 7h 39m 23s
+
+[2025-10-05 08:23:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:40 remaining present: true
+Running Time: 7h 40m 23s
+
+[2025-10-05 08:24:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:36 remaining present: true
+Running Time: 7h 41m 23s
+
+[2025-10-05 08:25:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:35 remaining present: true
+Running Time: 7h 42m 23s
+
+[2025-10-05 08:26:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:32 remaining present: true
+Running Time: 7h 43m 23s
+
+[2025-10-05 08:27:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:35 remaining present: true
+Running Time: 7h 44m 23s
+
+[2025-10-05 08:28:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:38 remaining present: true
+Running Time: 7h 45m 23s
+
+[2025-10-05 08:29:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	7%; discharging; 0:41 remaining present: true
+Running Time: 7h 46m 23s
+
+[2025-10-05 08:30:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	6%; discharging; 0:37 remaining present: true
+Running Time: 7h 47m 23s
+
+[2025-10-05 08:31:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	6%; discharging; 0:39 remaining present: true
+Running Time: 7h 48m 23s
+
+[2025-10-05 08:32:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	6%; discharging; 0:40 remaining present: true
+Running Time: 7h 49m 23s
+
+[2025-10-05 08:33:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	6%; discharging; 0:36 remaining present: true
+Running Time: 7h 50m 23s
+
+[2025-10-05 08:34:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	6%; discharging; 0:36 remaining present: true
+Running Time: 7h 51m 23s
+
+[2025-10-05 08:35:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	6%; discharging; 0:38 remaining present: true
+Running Time: 7h 52m 23s
+
+[2025-10-05 08:36:55]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	6%; discharging; 0:35 remaining present: true
+Running Time: 7h 53m 23s
+
+[2025-10-05 08:37:56]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	6%; discharging; 0:32 remaining present: true
+Running Time: 7h 54m 24s
+
+[2025-10-05 08:38:56]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	5%; discharging; 0:29 remaining present: true
+	Battery Warning: Final
+Running Time: 7h 55m 24s
+
+[2025-10-05 08:39:56]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	5%; discharging; 0:30 remaining present: true
+	Battery Warning: Final
+Running Time: 7h 56m 24s
+
+[2025-10-05 08:40:56]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	5%; discharging; 0:27 remaining present: true
+	Battery Warning: Final
+Running Time: 7h 57m 24s
+
+[2025-10-05 08:41:56]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	5%; discharging; 0:26 remaining present: true
+	Battery Warning: Final
+Running Time: 7h 58m 24s
+
+[2025-10-05 08:42:56]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	5%; discharging; 0:27 remaining present: true
+	Battery Warning: Final
+Running Time: 7h 59m 24s
+
+[2025-10-05 08:43:56]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	5%; discharging; 0:25 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 0m 24s
+
+[2025-10-05 08:44:56]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	5%; discharging; 0:27 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 1m 24s
+
+[2025-10-05 08:45:56]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	4%; discharging; 0:28 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 2m 24s
+
+[2025-10-05 08:46:56]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	4%; discharging; 0:29 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 3m 24s
+
+[2025-10-05 08:47:56]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	4%; discharging; 0:27 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 4m 24s
+
+[2025-10-05 08:48:56]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	4%; discharging; 0:29 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 5m 24s
+
+[2025-10-05 08:49:56]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	3%; discharging; 0:27 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 6m 24s
+
+[2025-10-05 08:50:56]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	3%; discharging; 0:25 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 7m 24s
+
+[2025-10-05 08:51:56]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	3%; discharging; 0:23 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 8m 25s
+
+[2025-10-05 08:52:57]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	3%; discharging; 0:25 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 9m 25s
+
+[2025-10-05 08:53:57]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	3%; discharging; 0:23 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 10m 25s
+
+[2025-10-05 08:54:57]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	2%; discharging; 0:21 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 11m 25s
+
+[2025-10-05 08:55:57]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	2%; discharging; 0:19 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 12m 25s
+
+[2025-10-05 08:56:57]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	2%; discharging; 0:17 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 13m 25s
+
+[2025-10-05 08:57:57]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	2%; discharging; 0:15 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 14m 25s
+
+[2025-10-05 08:58:57]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	2%; discharging; 0:13 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 15m 25s
+
+[2025-10-05 08:59:57]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	1%; discharging; 0:11 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 16m 25s
+
+[2025-10-05 09:00:57]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	1%; discharging; 0:09 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 17m 25s
+
+[2025-10-05 09:01:57]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	1%; discharging; 0:07 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 18m 25s
+
+[2025-10-05 09:02:57]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	1%; discharging; 0:05 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 19m 25s
+
+[2025-10-05 09:03:57]
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=6422627)	1%; discharging; 0:03 remaining present: true
+	Battery Warning: Final
+Running Time: 8h 20m 25s
+
